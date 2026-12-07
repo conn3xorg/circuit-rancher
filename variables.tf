@@ -68,12 +68,12 @@ variable "cert_manager_chart_sha256" {
 
 variable "helm_version" {
   type        = string
-  default     = "v3.22.1"
+  default     = "v3.22.2"
   description = "Helm release to install under /var/lib/conn3x-rancher. Rancher's docs ask for Helm 3. Change it with helm_checksums."
 
   validation {
     condition     = can(regex("^v[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.]+)?$", var.helm_version))
-    error_message = "helm_version is a Helm release tag with the leading v, such as \"v3.22.1\"."
+    error_message = "helm_version is a Helm release tag with the leading v, such as \"v3.22.2\"."
   }
 }
 
@@ -81,8 +81,8 @@ variable "helm_checksums" {
   type        = map(string)
   description = "SHA-256 of the Helm tarball for each architecture, from get.helm.sh."
   default = {
-    amd64 = "896cf63684a42a723d61c980369d6e588330927deb13676ca0d85006dd6da0ea"
-    arm64 = "4c29e286b279d170fa048ddfc3e4e83dcd069ca9c52102766ba672d7149e694d"
+    amd64 = "ceb5ab7ba9f8e973a79c23fe68b5932dbf4f943cb2de0679aaf54e68794a9ffd"
+    arm64 = "1206981b10ab2ec836a94c9b9041712baf465d58bf89841d57366d4e04c80e7d"
   }
 }
 
