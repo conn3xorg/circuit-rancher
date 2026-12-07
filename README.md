@@ -111,8 +111,8 @@ Set `rancher_version`, `rancher_chart_sha256` and `k3s_minors` together, reading
 | `k3s_minors` | list(string) | `["1.34", "1.35", "1.36"]` | Kubernetes minor versions the server's k3s may run, from the Rancher release's notes. |
 | `cert_manager_version` | string | `"v1.21.3"` | cert-manager chart version. |
 | `cert_manager_chart_sha256` | string | The v1.21.3 checksum | SHA-256 of `cert-manager-VERSION.tgz`. |
-| `helm_version` | string | `"v3.22.1"` | Helm release to install. |
-| `helm_checksums` | map(string) | The v3.22.1 checksums | SHA-256 of the Helm tarball, for `amd64` and `arm64`. |
+| `helm_version` | string | `"v3.22.2"` | Helm release to install. |
+| `helm_checksums` | map(string) | The v3.22.2 checksums | SHA-256 of the Helm tarball, for `amd64` and `arm64`. |
 | `replicas` | number | `-3` | Rancher pods. A negative number means up to that many, one per node. |
 | `chart_values` | any | `{}` | More Helm values for the Rancher chart. These reach state, so `bootstrapPassword` is refused here. |
 | `ssh_user` | string | `"root"` | User to log in as. |
